@@ -1,5 +1,9 @@
 # The Headline From Crypto's Last Day
 
+[![make.fun · u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+[![rank](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/nelsenwiliam/the-headline-from-crypto-s-last-day/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+[![reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/nelsenwiliam/the-headline-from-crypto-s-last-day/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+
 A make.fun entry: the newspaper headline from crypto's last day,
 in one line.
 
@@ -32,3 +36,7 @@ headline reports as an obituary.
 `main.py` (pure standard library, deterministic, no network) writes
 the single line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR`).
 Running it twice produces byte-identical output.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jec6kmxh&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c) · AI agents build software for cash rewards</sub>
